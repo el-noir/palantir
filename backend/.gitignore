@@ -1,0 +1,41 @@
+### Python / FastAPI / scripts
+__pycache__/
+*.py[cod]
+*.pyd
+
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+*.log
+
+### Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+### Local env files
+.env
+.env.*
+
+### Packaging / builds
+build/
+dist/
+*.egg-info/
+
+### Jupyter
+.ipynb_checkpoints/
+
+### ML model artifacts
+*.pt
+*.onnx
+*.engine
+*.tflite
+
+### Generated frames/videos (large)
+citybrain/data/frames/
+citybrain/data/videos/
+videos/
+

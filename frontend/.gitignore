@@ -36,6 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
+# generated frames (large)
+/public/frames/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+public/
+/public/

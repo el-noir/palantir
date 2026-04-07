@@ -93,4 +93,5 @@ next-env.d.ts
 backend/citybrain/data/frames/
 backend/citybrain/data/videos/
 backend/videos/
+frontend/public/
 frontend/public/frames/

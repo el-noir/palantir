@@ -79,9 +79,15 @@ next-env.d.ts
 # ML / Media artifacts (large)
 # ------------------------------
 *.pt
+*.pth
+*.ckpt
 *.onnx
 *.engine
 *.tflite
+*.mp4
+*.mov
+*.avi
+*.mkv
 
 # Generated frames/videos (large)
 backend/citybrain/data/frames/
